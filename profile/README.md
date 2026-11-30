@@ -3,7 +3,7 @@
 </p>
 
 
-Community-driven projects, tools, and resources for Advatek products. Not officially supported by Advatek Lighting.
+Community-driven projects, tools, and resources for Advatek products. Not officially supported by Advatek Lighting's support team.
 
 
 ## Public projects
