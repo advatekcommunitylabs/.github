@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/advatek-community-labs.png" alt="Advatek Community Labs" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/advatekcommunitylabs/.github/main/profile/assets/advatek-community-labs-dark.png"><img src="https://raw.githubusercontent.com/advatekcommunitylabs/.github/main/profile/assets/advatek-community-labs.png" alt="Advatek Community Labs" width="100%"></picture>
 </p>
 
 
