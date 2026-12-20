@@ -30,7 +30,7 @@ Integrations distributed through other platforms. Check each repository for comp
 | --- | --- | --- |
 | [PixLite Mk3 for Bitfocus Companion](https://github.com/bitfocus/companion-module-advatek-pixlite-mk3) | Available in Companion | Discover controllers and control SHOWTime playback, intensity and colour, with device feedback. |
 | [PixLite Mk3 for Node-RED](https://flows.nodered.org/node/@advatek-community-labs/node-red-pixlite-mk3) | Available in Node-RED Flow Library | Connects Node-RED to PixLite Mk3 controllers for SHOWTime playback control. |
-| [PixLite Mk3 for Chataigne](https://github.com/JamesAdvatek/PixLite-Mk3-Chataigne) | Community beta ([catalogue](https://github.com/benkuper/Chataigne-community-modules)) | Trigger stored SHOWTime scenes and playlists from Chataigne, with playback controls and status feedback. |
+| [PixLite Mk3 for Chataigne](https://github.com/JamesAdvatek/PixLite-Mk3-Chataigne) | [Available in Chataigne](https://github.com/benkuper/Chataigne-community-modules) (v1.0.0) | Trigger stored SHOWTime scenes and playlists from Chataigne, with playback controls and status feedback. |
 
 ## Support boundaries
 
