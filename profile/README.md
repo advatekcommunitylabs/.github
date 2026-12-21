@@ -14,6 +14,7 @@ Community projects for Advatek products.
 
 | Project | Status | Purpose |
 | --- | --- | --- |
+| [PixLite Mk3 DAW Plug-in](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW) | [Demo and beta access](https://advatekcommunitylabs.github.io/daw-plugin/) | Trigger SHOWTime scenes and playlists from a music timeline and automate brightness and colour with VST3 or Audio Units. |
 | [PixLite Mk3 Contact Trigger](https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger) | Community hardware project | Turns physical switches and relay contacts into PixLite Mk3 scene, playlist, intensity and test mode actions. |
 | [PixLite Control Gateway](https://github.com/advatekcommunitylabs/PixLite-Control-Gateway) | [Browser installer](https://advatekcommunitylabs.github.io/PixLite-Control-Gateway/install/?board=sonoff-dongle-m-mg24#flash) for SONOFF Dongle-M (EFR32MG24) | Trigger PixLite Mk3 scenes and playlists from Zigbee buttons or OSC over the local network. |
 | [PixLite Mk3 TouchDesigner](https://github.com/advatekcommunitylabs/PixLite-Mk3-TouchDesigner) | Community software project | Connects TouchDesigner to PixLite Mk3 controllers for real-time control and pixel-data workflows. |
