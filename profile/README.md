@@ -14,11 +14,12 @@ Community projects for Advatek products.
 
 | Project | Status | Purpose |
 | --- | --- | --- |
-| [PixLite Mk3 DAW Plug-in](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW) | [Demo and beta access](https://advatekcommunitylabs.github.io/daw-plugin/) | Trigger SHOWTime scenes and playlists from a music timeline and automate brightness and colour with VST3 or Audio Units. |
+| [PixLite Mk3 DAW Plug-in (VST3 and Audio Units)](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW) | [Demo and beta access](https://advatekcommunitylabs.github.io/daw-plugin/) | Trigger SHOWTime scenes and playlists from a music timeline and automate brightness and colour. |
 | [PixLite Mk3 Contact Trigger](https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger) | Community hardware project | Turns physical switches and relay contacts into PixLite Mk3 scene, playlist, intensity and test mode actions. |
 | [PixLite Control Gateway](https://github.com/advatekcommunitylabs/PixLite-Control-Gateway) | [Browser installer](https://advatekcommunitylabs.github.io/PixLite-Control-Gateway/install/?board=sonoff-dongle-m-mg24#flash) for SONOFF Dongle-M (EFR32MG24) | Trigger PixLite Mk3 scenes and playlists from Zigbee buttons or OSC over the local network. |
 | [PixLite Mk3 TouchDesigner](https://github.com/advatekcommunitylabs/PixLite-Mk3-TouchDesigner) | Community software project | Connects TouchDesigner to PixLite Mk3 controllers for real-time control and pixel-data workflows. |
 | [PixLite Mk3 Loxone](https://github.com/advatekcommunitylabs/PixLite-Mk3-Loxone) | Work in progress | Product Management prototype to help customers and integrators explore native Loxone control of PixLite Mk3 SHOWTime. |
+| [PixLite Mk3 for Homey Pro](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey) | [Developer preview](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey#run-the-preview) | Use Homey Flows to start a SHOWTime scene at sunset and dim the lights later. PixLite plays the scene locally. |
 | [PixLite Mk3 Home Assistant](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant) | [Community beta](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant/releases/tag/v0.4.1-beta.1) | Prototype for local pixel brightness, colour, SHOWTime playback and controller health monitoring in Home Assistant. |
 
 <a name="projects-now-maintained-upstream"></a>
