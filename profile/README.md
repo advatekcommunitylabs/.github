@@ -9,15 +9,19 @@ Community projects for Advatek products.
 
 | Project | Status | What you can do |
 | --- | --- | --- |
+| [PixLite Mk3 for Homey Pro](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey) | [Developer preview](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey#run-the-preview) | Start a scene at sunset and dim it later with Homey Flows. |
+| [PixLite Mk3 for Loxone](https://github.com/advatekcommunitylabs/PixLite-Mk3-Loxone) | Work in progress | Control SHOWTime playback from Loxone. |
+| [PixLite Mk3 for Home Assistant](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant) | [Community beta](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant/releases/tag/v0.4.1-beta.1) | Control playback and monitor controller health. |
+| [PixLite Mk3 for TouchDesigner](https://github.com/advatekcommunitylabs/PixLite-Mk3-TouchDesigner) | Early development | Stream pixel data from TouchDesigner. |
+| [PixLite Mk3 for vvvv gamma](https://github.com/advatekcommunitylabs/VL.Advatek_PixLite_Mk3) | Developer preview | Discover controllers, check status and switch between scenes and live input. |
+
+
+### Public projects
+| Project | Status | What you can do |
+| --- | --- | --- |
 | [PixLite Mk3 DAW Plug-in (VST3 and Audio Units)](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW) | [Development preview](https://advatekcommunitylabs.github.io/daw-plugin/) | Cue SHOWTime scenes and automate brightness from a music timeline. |
 | [PixLite Mk3 Contact Trigger](https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger) | [Community beta](https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger/releases/tag/v1.0.0-beta.6) | Trigger scenes with switches or relay contacts. |
 | [PixLite Control Gateway](https://github.com/advatekcommunitylabs/PixLite-Control-Gateway) | [SONOFF Dongle-M installer](https://advatekcommunitylabs.github.io/PixLite-Control-Gateway/install/?board=sonoff-dongle-m-mg24#flash) | Trigger scenes and playlists with Zigbee buttons or OSC. |
-| [PixLite Mk3 for TouchDesigner](https://github.com/advatekcommunitylabs/PixLite-Mk3-TouchDesigner) | Early development | Stream pixel data from TouchDesigner. |
-| [PixLite Mk3 for Loxone](https://github.com/advatekcommunitylabs/PixLite-Mk3-Loxone) | Work in progress | Control SHOWTime playback from Loxone. |
-| [PixLite Mk3 for Homey Pro](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey) | [Developer preview](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey#run-the-preview) | Start a scene at sunset and dim it later with Homey Flows. |
-| [PixLite Mk3 for Home Assistant](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant) | [Community beta](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant/releases/tag/v0.4.1-beta.1) | Control playback and monitor controller health. |
-| [PixLite Mk3 for vvvv gamma](https://github.com/advatekcommunitylabs/VL.Advatek_PixLite_Mk3) | Developer preview | Discover controllers, check status and switch between scenes and live input. |
-| [MariMapper](https://github.com/advatekcommunitylabs/marimapper) | [Proposed update](https://github.com/TheMariday/marimapper/pull/120) | Follow development of native PixLite support. |
 
 <a name="projects-now-maintained-upstream"></a>
 <a name="maintained-upstream-systems"></a>
@@ -29,6 +33,7 @@ Community projects for Advatek products.
 | [Bitfocus Companion](https://github.com/bitfocus/companion-module-advatek-pixlite-mk3) | Available in Companion | Trigger scenes and adjust brightness from a button. |
 | [Node-RED](https://flows.nodered.org/node/@advatek-community-labs/node-red-pixlite-mk3) | Available in the Flow Library | Trigger SHOWTime playback from a flow. |
 | [Chataigne](https://github.com/advatekcommunitylabs/PixLite-Mk3-Chataigne-Module) | Community module available · [Native support merged](https://github.com/benkuper/Chataigne/pull/400) | Play scenes and playlists from timeline cues. |
+| [MariMapper](https://github.com/TheMariday/marimapper/) | [Proposed update](https://github.com/TheMariday/marimapper/pull/120) | Follow development of native PixLite support. |
 
 ## Supporting repositories
 
