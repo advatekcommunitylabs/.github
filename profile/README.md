@@ -15,16 +15,13 @@ Community projects for Advatek products.
 | [PixLite Mk3 for TouchDesigner](https://github.com/advatekcommunitylabs/PixLite-Mk3-TouchDesigner) | Early development | Stream pixel data from TouchDesigner. |
 | [PixLite Mk3 for vvvv gamma](https://github.com/advatekcommunitylabs/VL.Advatek_PixLite_Mk3) | Developer preview | Discover controllers, check status and switch between scenes and live input. |
 
-
-### Public projects
+#### Advatek Specific
 | Project | Status | What you can do |
 | --- | --- | --- |
-| [PixLite Mk3 DAW Plug-in (VST3 and Audio Units)](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW) | [Development preview](https://advatekcommunitylabs.github.io/daw-plugin/) | Cue SHOWTime scenes and automate brightness from a music timeline. |
+| [PixLite Mk3 DAW Plug-in (VST3 and Audio Units)](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW) | [Info page](https://advatekcommunitylabs.github.io/daw-plugin/) | Cue SHOWTime scenes and automate brightness from a DAW timeline. |
 | [PixLite Mk3 Contact Trigger](https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger) | [Community beta](https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger/releases/tag/v1.0.0-beta.6) | Trigger scenes with switches or relay contacts. |
 | [PixLite Control Gateway](https://github.com/advatekcommunitylabs/PixLite-Control-Gateway) | [SONOFF Dongle-M installer](https://advatekcommunitylabs.github.io/PixLite-Control-Gateway/install/?board=sonoff-dongle-m-mg24#flash) | Trigger scenes and playlists with Zigbee buttons or OSC. |
 
-<a name="projects-now-maintained-upstream"></a>
-<a name="maintained-upstream-systems"></a>
 
 ## Partner platforms
 
