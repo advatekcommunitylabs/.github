@@ -9,6 +9,7 @@ Community projects for Advatek products.
 
 | Project | Status | What you can do |
 | --- | --- | --- |
+| [PixLite Mk3 for BrightSign](https://github.com/advatekcommunitylabs/PixLite-Mk3-for-BrightSign) | [Illustrated preview](https://github.com/advatekcommunitylabs/PixLite-Mk3-for-BrightSign#one-film-three-lighting-cues) | See how digital signage and interactive exhibits could cue SHOWTime scenes in shops, museums and visitor attractions. |
 | [PixLite Mk3 for Homey Pro](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey) | [Developer preview](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey#run-the-preview) | Start a scene at sunset and dim it later with Homey Flows. |
 | [PixLite Mk3 for Loxone](https://github.com/advatekcommunitylabs/PixLite-Mk3-Loxone) | Work in progress | Control SHOWTime playback from Loxone. |
 | [PixLite Mk3 for Home Assistant](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant) | [Community beta](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant/releases/tag/v0.4.1-beta.1) | Control playback and monitor controller health. |
