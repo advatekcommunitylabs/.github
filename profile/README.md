@@ -29,7 +29,7 @@ Community projects for Advatek products.
 | --- | --- | --- |
 | [Bitfocus Companion](https://github.com/bitfocus/companion-module-advatek-pixlite-mk3) | Available in Companion | Trigger scenes and adjust brightness from a button. |
 | [Node-RED](https://flows.nodered.org/node/@advatek-community-labs/node-red-pixlite-mk3) | Available in the Flow Library | Trigger SHOWTime playback from a flow. |
-| [Chataigne](https://github.com/advatekcommunitylabs/PixLite-Mk3-Chataigne-Module) | Community module available · [Native support merged](https://github.com/benkuper/Chataigne/pull/400) | Play scenes and playlists from timeline cues. |
+| [Chataigne](https://benjamin.kuperberg.fr/chataigne/en) | Built into [Chataigne 1.10.6](https://github.com/benkuper/Chataigne/pull/400) | Choose **Hardware > PixLite Mk3 (Native)** to trigger SHOWTime scenes and playlists and read controller statistics. |
 | [MariMapper](https://github.com/TheMariday/marimapper/) | [Proposed update](https://github.com/TheMariday/marimapper/pull/120) | Follow development of native PixLite support. |
 
 ## Supporting repositories
