@@ -32,12 +32,6 @@ Community projects for Advatek products.
 | [Chataigne](https://benjamin.kuperberg.fr/chataigne/en) | Built into [Chataigne 1.10.6](https://github.com/benkuper/Chataigne/pull/400) | Choose **Hardware > PixLite Mk3 (Native)** to trigger SHOWTime scenes and playlists and read controller statistics. |
 | [MariMapper](https://github.com/TheMariday/marimapper/) | [Proposed update](https://github.com/TheMariday/marimapper/pull/120) | Follow development of native PixLite support. |
 
-## Supporting repositories
-
-- [DAW demo site](https://github.com/advatekcommunitylabs/daw-plugin) hosts examples and beta access. [The original site](https://github.com/advatekcommunitylabs/pixlite-mk3) keeps older links working.
-- [Chataigne](https://github.com/advatekcommunitylabs/Chataigne) and [Chataigne community modules](https://github.com/advatekcommunitylabs/Chataigne-community-modules) are development forks.
-- [Organisation profile](https://github.com/advatekcommunitylabs/.github) contains this page and its artwork.
-
 ## Support boundaries
 
 For setup help, check each repository. Advatek Technical Support does not cover these projects unless stated otherwise.
