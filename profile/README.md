@@ -32,7 +32,7 @@ Select a project for setup instructions, downloads or development updates. Each 
   </thead>
   <tbody>
     <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger">PixLite Mk3 Contact Trigger</a></td><td>🟢 Released</td><td>Use ESP32 contact closures to trigger SHOWTime scenes, playlists and intensity from physical switches. PixLite Control Gateway is the planned successor.</td></tr>
-    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Control-Gateway">PixLite Control Gateway</a></td><td>🟡 Beta / preview</td><td>Trigger scenes with Zigbee buttons or OSC. The SONOFF Dongle-M installer is available; other hardware targets are in development.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Control-Gateway">PixLite Control Gateway</a></td><td>🟡 Beta / preview</td><td>Trigger scenes with contact closure Zigbee buttons or OSC. Various hardware targets are in development.</td></tr>
     <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW">DAW plug-in (VST3 / AU)</a></td><td>🟡 Beta / preview</td><td>Cue SHOWTime scenes and automate brightness from a DAW timeline. Windows VST3 preview; macOS testing is pending.</td></tr>
   </tbody>
 </table>
