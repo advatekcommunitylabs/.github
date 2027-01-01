@@ -47,7 +47,7 @@ Select a project for setup instructions, downloads or development updates. Each 
     <tr><td><a href="https://github.com/bitfocus/companion-module-advatek-pixlite-mk3">Bitfocus Companion</a></td><td>🟢 Released</td><td>Trigger SHOWTime scenes and adjust brightness from a button. Available in Companion.</td></tr>
     <tr><td><a href="https://flows.nodered.org/node/@advatek-community-labs/node-red-pixlite-mk3">Node-RED</a></td><td>🟢 Released</td><td>Build SHOWTime playback, monitoring and media transfer into your flows. Available in the Flow Library.</td></tr>
     <tr><td><a href="https://benjamin.kuperberg.fr/chataigne/en">Chataigne</a></td><td>🟢 Released</td><td>Trigger scenes and playlists and monitor controllers using the native PixLite Mk3 module in Chataigne 1.10.6.</td></tr>
-    <tr><td><a href="https://github.com/TheMariday/marimapper/pull/120">MariMapper</a></td><td>⚪ In development</td><td>Follow the proposed upstream contribution for native PixLite support.</td></tr>
+    <tr><td><a href="https://github.com/TheMariday/marimapper/pull/120">MariMapper</a></td><td>⚪ In development</td><td>Follow the proposed upstream contribution for native PixLite support when mapping LEDs from a camera.</td></tr>
   </tbody>
 </table>
 
