@@ -4,27 +4,52 @@
 
 Explore, build and share open-source tools and integrations for PixLite Mk3 LED pixel control.
 
-## Projects
-
-Projects are listed by maturity, from publicly available integrations to concepts in development. Select a project for setup instructions, downloads or development updates.
+Select a project for setup instructions, downloads or development updates. Each category is ordered by maturity.
 
 **Status:** 🟢 Released (publicly available) · 🟡 Beta / preview (available for testing) · ⚪ In development (not ready for general use).
 
-| Project | Status | What you can do |
-| :--- | :--- | :--- |
-| [Home Assistant](https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant) | 🟢 Released | Control SHOWTime playback, brightness and colour, and monitor controller health. Install through Home Assistant Marketplace or HACS on earlier versions. |
-| [Bitfocus Companion](https://github.com/bitfocus/companion-module-advatek-pixlite-mk3) | 🟢 Released | Trigger SHOWTime scenes and adjust brightness from a button. Available in Companion. |
-| [Node-RED](https://flows.nodered.org/node/@advatek-community-labs/node-red-pixlite-mk3) | 🟢 Released | Build SHOWTime playback, monitoring and media transfer into your flows. Available in the Flow Library. |
-| [Chataigne](https://benjamin.kuperberg.fr/chataigne/en) | 🟢 Released | Trigger scenes and playlists and monitor controllers using the native PixLite Mk3 module in Chataigne 1.10.6. |
-| [PixLite Mk3 Contact Trigger](https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger) | 🟡 Beta / preview | Use ESP32-based contact closures to trigger SHOWTime scenes, playlists and intensity from physical switches. |
-| [PixLite Control Gateway](https://github.com/advatekcommunitylabs/PixLite-Control-Gateway) | 🟡 Beta / preview | Trigger scenes with Zigbee buttons or OSC. The SONOFF Dongle-M installer is available; other hardware targets are in development. |
-| [Homey Pro](https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey) | 🟡 Beta / preview | Automate SHOWTime scenes, playlists and brightness with Homey Flows. Developer preview via the Homey CLI. |
-| [DAW plug-in (VST3 / AU)](https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW) | 🟡 Beta / preview | Cue SHOWTime scenes and automate brightness from a DAW timeline. Windows VST3 preview; macOS testing is pending. |
-| [vvvv gamma](https://github.com/advatekcommunitylabs/VL.Advatek_PixLite_Mk3) | 🟡 Beta / preview | Discover controllers, monitor health and switch between SHOWTime scenes and live input using VL nodes. |
-| [TouchDesigner](https://github.com/advatekcommunitylabs/PixLite-Mk3-TouchDesigner) | ⚪ In development | Explore real-time PixLite Mk3 control and pixel data workflows from TouchDesigner. |
-| [Loxone](https://github.com/advatekcommunitylabs/PixLite-Mk3-Loxone) | ⚪ In development | Explore native control of SHOWTime playback from a Loxone automation system. |
-| [MariMapper](https://github.com/TheMariday/marimapper/pull/120) | ⚪ In development | Follow the proposed upstream contribution for native PixLite support. |
-| [BrightSign](https://github.com/advatekcommunitylabs/PixLite-Mk3-for-BrightSign) | ⚪ In development | Explore an illustrated preview of SHOWTime cues for digital signage and interactive exhibits. |
+## Public projects
+
+<table width="100%">
+  <thead>
+    <tr><th width="205" align="left">Project</th><th width="155" align="left">Status</th><th width="400" align="left">What you can do</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Mk3-Home-Assistant">Home Assistant</a></td><td>🟢 Released</td><td>Control SHOWTime playback, brightness and colour, and monitor controller health. Install through Home Assistant Marketplace or HACS on earlier versions.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Mk3-TouchDesigner">TouchDesigner</a></td><td>🟢 Released</td><td>Control PixLite Mk3 controllers and stream live pixel data from TouchDesigner via Art-Net or sACN. Download the component from the repository.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Mk3-Homey">Homey Pro</a></td><td>🟡 Beta / preview</td><td>Automate SHOWTime scenes, playlists and brightness with Homey Flows. Developer preview via the Homey CLI.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/VL.Advatek_PixLite_Mk3">vvvv gamma</a></td><td>🟡 Beta / preview</td><td>Discover controllers, monitor health and switch between SHOWTime scenes and live input using VL nodes.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Mk3-Loxone">Loxone</a></td><td>⚪ In development</td><td>Explore native control of SHOWTime playback from a Loxone automation system.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Mk3-for-BrightSign">BrightSign</a></td><td>⚪ In development</td><td>Explore an illustrated preview of SHOWTime cues for digital signage and interactive exhibits.</td></tr>
+  </tbody>
+</table>
+
+## Advatek-specific projects
+
+<table width="100%">
+  <thead>
+    <tr><th width="205" align="left">Project</th><th width="155" align="left">Status</th><th width="400" align="left">What you can do</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Mk3-Contact-Trigger">PixLite Mk3 Contact Trigger</a></td><td>🟢 Released</td><td>Use ESP32 contact closures to trigger SHOWTime scenes, playlists and intensity from physical switches. PixLite Control Gateway is the planned successor.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-Control-Gateway">PixLite Control Gateway</a></td><td>🟡 Beta / preview</td><td>Trigger scenes with Zigbee buttons or OSC. The SONOFF Dongle-M installer is available; other hardware targets are in development.</td></tr>
+    <tr><td><a href="https://github.com/advatekcommunitylabs/PixLite-SHOWTime-DAW">DAW plug-in (VST3 / AU)</a></td><td>🟡 Beta / preview</td><td>Cue SHOWTime scenes and automate brightness from a DAW timeline. Windows VST3 preview; macOS testing is pending.</td></tr>
+  </tbody>
+</table>
+
+## Partner platforms
+
+<table width="100%">
+  <thead>
+    <tr><th width="205" align="left">Project</th><th width="155" align="left">Status</th><th width="400" align="left">What you can do</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/bitfocus/companion-module-advatek-pixlite-mk3">Bitfocus Companion</a></td><td>🟢 Released</td><td>Trigger SHOWTime scenes and adjust brightness from a button. Available in Companion.</td></tr>
+    <tr><td><a href="https://flows.nodered.org/node/@advatek-community-labs/node-red-pixlite-mk3">Node-RED</a></td><td>🟢 Released</td><td>Build SHOWTime playback, monitoring and media transfer into your flows. Available in the Flow Library.</td></tr>
+    <tr><td><a href="https://benjamin.kuperberg.fr/chataigne/en">Chataigne</a></td><td>🟢 Released</td><td>Trigger scenes and playlists and monitor controllers using the native PixLite Mk3 module in Chataigne 1.10.6.</td></tr>
+    <tr><td><a href="https://github.com/TheMariday/marimapper/pull/120">MariMapper</a></td><td>⚪ In development</td><td>Follow the proposed upstream contribution for native PixLite support.</td></tr>
+  </tbody>
+</table>
 
 ## Support boundaries
 
