@@ -2,11 +2,11 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/advatekcommunitylabs/.github/main/profile/assets/advatek-community-labs-dark.png"><img src="https://raw.githubusercontent.com/advatekcommunitylabs/.github/main/profile/assets/advatek-community-labs.png" alt="Advatek Community Labs" width="100%"></picture>
 </p>
 
-Explore, build and share open-source tools and integrations for PixLite Mk3 LED pixel control.
+Explore, build and share open-source tools and integrations for PixLite Mk3 LED pixel control. Get in touch to contribute!
 
-Select a project for setup instructions, downloads or development updates. Each category is ordered by maturity.
+Select a project for setup instructions, downloads or development updates. Each category is ordered by maturity. Some projects have graduated from Labs and are now maintained as part of upstream projects.
 
-**Status:** 🟢 Released (publicly available) · 🟡 Beta / preview (available for testing) · ⚪ In development (not ready for general use).
+**Status:** 🟢 Released (publicly available) · 🟡 Beta / preview (available for testing) · ⚪ In development (not ready for general use on projects).
 
 ## Public projects
 
