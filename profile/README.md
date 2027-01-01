@@ -37,7 +37,7 @@ Select a project for setup instructions, downloads or development updates. Each 
   </tbody>
 </table>
 
-## Partner platforms
+## Partner repos
 
 <table width="100%">
   <thead>
